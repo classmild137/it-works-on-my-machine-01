@@ -8,10 +8,6 @@ A make.fun entry for [It Works on My Machine: One Line Excuse](https://make.fun/
 
 `main.py` writes one line to `/output/entry.txt`: the excuse that comes right after "it works on my machine" — a laptop clock stuck on yesterday, a cache from March, and the CEO double-clicking at 9 a.m. Deterministic — the same line on every run, 145 characters, inside the 1–200 gate.
 
-## Why this line
-
-The judge brief rewards one concrete detail that makes the failure feel real, so the line stacks three of them instead of one: the exact hour it broke (the clock says yesterday), the exact stale state (a cache from March), and the exact person watching (the CEO, who clicked the button twice at 9 a.m.). Each detail is checkable in one read, and none of them needs the reader to know the codebase — the excuse lands for anyone who has ever shipped on a Friday.
-
 ## Run it
 
 ```sh
